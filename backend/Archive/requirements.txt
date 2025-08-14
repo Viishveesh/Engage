@@ -1,0 +1,8 @@
+Flask==3.1.0
+flask-cors==6.0.0
+PyJWT==2.9.0
+pymongo==3.11.4
+Flask-SocketIO==5.3.6
+Flask-SocketIO==5.5.1
+eventlet==0.40.1
+boto3==1.37.36
